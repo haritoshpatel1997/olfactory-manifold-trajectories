@@ -9,9 +9,13 @@ multichannel response S(t), its ordered low-dimensional PCA trajectory z_k(t), a
 g_k — and evaluates them for analyte identification, concentration prediction, humidity perturbation, and
 binary-mixture composition estimation.
 
+- **Paper:** *Olfactory manifold trajectories of time-series sensor data enable interpretable chemical sensing*, Science Advances (Patel, Aizenberg, and co-authors). DOI added upon publication.
+- **Data archive (Zenodo):** https://doi.org/10.5281/zenodo.24967644
+- **This repository:** https://github.com/haritoshpatel1997/olfactory-manifold-trajectories
+
 ## Setup
 
-1. Download the data archive from Zenodo (DOI in the article) and unzip it next to this repository:
+1. Download the data archive from Zenodo (https://doi.org/10.5281/zenodo.24967644) and unzip it next to this repository:
 
    ```
    parent/
