@@ -1,17 +1,29 @@
 # Olfactory manifold trajectories — analysis code
 
-Code for *"Olfactory manifold trajectories of time-series sensor data enable interpretable chemical sensing"*
-(Patel, Aizenberg, and co-authors; Science Advances). It regenerates every data-derived figure panel and every
-computed table of the article and its Supplementary Information from the raw sensor recordings.
+Analysis code for the article:
+
+> **Olfactory manifold trajectories of time-series sensor data enable interpretable chemical sensing**
+>
+> Haritosh Patel, Ethan A. Ye, Vicente Garrido Portilla, Jack Alvarenga, Jacopo Movilli, Michael Aizenberg,
+> Owen Gibbs, Anna V. Shneidman, Venkatesh N. Murthy, Alexander Tropsha, and Joanna Aizenberg
+>
+> *Science Advances* (in press; article DOI will be added upon publication)
+
+**Data archive (Zenodo):** https://doi.org/10.5281/zenodo.24967644
+
+This repository regenerates every data-derived figure panel and every computed table of the article and its
+Supplementary Information from the raw sensor recordings in the data archive.
+
+## Abstract
+
+Volatile organic compounds in indoor air threaten health, yet continuous monitoring remains difficult because low-cost gas sensors are cross-reactive and sensitive to changing conditions. Here, we treat each chemical exposure as the evolving response of an entire sensor array and compare three linked representations: the full multichannel time series, an ordered low-dimensional trajectory, and compact geometric descriptors. This trajectory view reveals a useful geometric organization of chemical information: identity is reflected in characteristic trajectory organization and morphology, whereas quantity prominently modulates trajectory extent, displacement, and scale, without requiring these effects to be strictly independent. Using a modular sensor array, we studied benzene, formaldehyde, and toluene across multiple concentration levels. The full temporal response identified the three VOCs with 99.5% accuracy, while the reduced trajectory retained 93.4% accuracy and geometric descriptors retained 77.8%, revealing a progressive trade-off among predictive information, compression, and interpretability. The reduced trajectory also preserved quantitative information across concentration levels not used for model fitting, with performance comparable to the full time series. Extending the framework beyond single compounds, benzene:toluene mixtures formed composition-dependent trajectories, while controlled humidity changes produced structured shifts in trajectory orientation that could be geometrically aligned. Together, these results show how cross-reactive sensor arrays can reorganize chemical identity, quantity, mixture composition, and environmental variation into interpretable population-level dynamics.
+
+## Code and data model
 
 The manuscript represents each exposure of a cross-reactive sensor array at three linked levels — the full
 multichannel response S(t), its ordered low-dimensional PCA trajectory z_k(t), and scalar geometric descriptors
 g_k — and evaluates them for analyte identification, concentration prediction, humidity perturbation, and
 binary-mixture composition estimation.
-
-- **Paper:** *Olfactory manifold trajectories of time-series sensor data enable interpretable chemical sensing*, Science Advances (Patel, Aizenberg, and co-authors). DOI added upon publication.
-- **Data archive (Zenodo):** https://doi.org/10.5281/zenodo.24967644
-- **This repository:** https://github.com/haritoshpatel1997/olfactory-manifold-trajectories
 
 ## Setup
 
